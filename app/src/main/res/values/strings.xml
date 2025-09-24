@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ListaDeContatos</string>
+    <array name="contatos">
+        <item>Aline</item>
+        <item>Lucas</item>
+        <item>Rafael</item>
+        <item>Gabriel</item>
+        <item>Silvana</item>
+    </array>
+</resources>
